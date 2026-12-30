@@ -1,0 +1,25 @@
+<html>
+<body>
+		
+</body>
+<center>
+ <table border="1" cellpidding="12">
+<tr>
+<td>qno</td>
+<td>question</td>	
+<td>ans</td>
+<td>userAns</td>
+<td>marks</td>
+</tr>		
+<tr th:each="q:${session.current_Question}">
+<td th:text="${q.qno}"></td>
+<td th:text="${q.question}"></td>
+<td th:text="${q.ans}"></td>
+<td th:text="${q.userAns}"></td>
+<td th:text="${q.marks}"></td>
+</tr>	
+</table>
+	total=
+<h1 th:text="${total}"></h1>
+ </center>
+</html> 
